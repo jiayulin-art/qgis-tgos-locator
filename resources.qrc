@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/plugins/tgos_locator" >
+        <file>icon.png</file>
+    </qresource>
+</RCC>
